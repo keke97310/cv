@@ -1,0 +1,67 @@
+<div class="wrap grid">
+  <div class="text">
+    <h1>Salut, moi c'est <em class="s">Kevin.</em></h1>
+    <p class="lead">
+      Développeur full-stack à Kourou. Je conçois des applications web et desktop de bout en bout,
+      de l'API Symfony à l'interface Angular.
+    </p>
+    <p class="sub">
+      Avant le code, quinze ans de sûreté au Centre spatial guyanais. J'en ai gardé la rigueur et le
+      sens des procédures. Cette double compétence, je veux la mettre au service de la programmation
+      et de la fiabilité des systèmes de contrôle d'accès.
+    </p>
+    <div class="actions">
+      <button class="btn main" type="button" (click)="togglePitch()">
+        <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        {{ speaking() ? 'Arrêter' : 'Écouter ma présentation' }}
+      </button>
+      <a class="btn" [href]="videoUrl" target="_blank" rel="noopener">Voir ma vidéo</a>
+      <a class="btn" href="#projets">Voir mes projets</a>
+      <a class="btn" href="#contact">Me contacter</a>
+    </div>
+    <p class="caption" [class.show]="caption()" aria-live="polite">{{ caption() }}</p>
+  </div>
+
+  <div class="badge-col">
+    <div class="hang">
+      <div class="strap"></div>
+      <div class="clip"></div>
+      <button class="badge" type="button" [attr.aria-pressed]="flipped()" aria-label="Retourner le badge" (click)="flip()">
+        <span class="badge-in">
+          <span class="face front">
+            <span class="b-head">
+              <span class="b-logo">KA</span>
+              <span><b>BADGE DÉVELOPPEUR</b><small>Portfolio 2026</small></span>
+            </span>
+            <img class="b-photo" src="portrait.jpg" width="300" height="400" alt="Portrait de Kevin Achamana" />
+            <span class="b-name">KEVIN ACHAMANA</span>
+            <span class="b-row"><span>KA-0001</span><span>Full-stack</span><span>Kourou</span></span>
+            <span class="b-code"></span>
+          </span>
+          <span class="face back">
+            <span class="b-title">Ce que je suis</span>
+            @for (line of badgeBack; track line.title) {
+              <span class="b-line">
+                <span>{{ line.title }}<small>{{ line.detail }}</small></span>
+              </span>
+            }
+            <span class="sign">Kevin</span>
+          </span>
+        </span>
+      </button>
+    </div>
+    <p class="hint">Touche le badge pour le retourner</p>
+  </div>
+
+  <div class="facts-col">
+    <dl class="facts">
+      @for (fact of facts; track fact.label) {
+        <div>
+          <dt>{{ fact.label }}</dt>
+          <dd>{{ fact.value }}</dd>
+        </div>
+      }
+    </dl>
+    <p class="quote">« De la base de données jusqu'au dernier pixel. »</p>
+  </div>
+</div>

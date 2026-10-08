@@ -1,0 +1,22 @@
+<nav class="nav" aria-label="Sections">
+  <ul>
+    @for (section of sections; track section.id) {
+      <li>
+        <a [href]="'#' + section.id" [class.on]="active() === section.id">{{ section.label }}</a>
+      </li>
+    }
+  </ul>
+</nav>
+
+<main>
+  <app-hero id="apropos" />
+  <app-skills id="competences" class="block" />
+  <app-projects id="projets" class="block" />
+  <app-timeline id="parcours" class="block" />
+  <app-education id="formation" class="block" />
+  <app-contact id="contact" />
+</main>
+
+<footer>
+  <div class="wrap">Kevin-Marcel Achamana, Kourou, Guyane française. Site codé avec Angular, 2026.</div>
+</footer>
