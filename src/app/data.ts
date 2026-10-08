@@ -36,7 +36,7 @@ export const FACTS: Fact[] = [
 
 export const BADGE_BACK: { title: string; detail: string }[] = [
   { title: 'Développeur full-stack', detail: 'Angular, Symfony, FastAPI' },
-  { title: "Créateur d'applications", detail: '6 projets, seul ou en équipe' },
+  { title: "Créateur d'applications", detail: '8 projets, seul ou en équipe' },
   { title: 'Agent de protection', detail: 'Centre spatial guyanais depuis 2008' },
   { title: 'Reconverti', detail: 'DonkeySchool, 2023-2024' },
   { title: 'Ancien formateur', detail: 'Sécurité incendie, RSMA Guyane' },
@@ -78,6 +78,7 @@ export const SKILLS: Skill[] = [
   skill('Al', 'Alembic', 'data'),
   skill('Gt', 'Git', 'outils'), skill('Gh', 'GitHub', 'outils'), skill('Fg', 'Figma', 'outils'),
   skill('Cc', 'Claude Code', 'outils'), skill('Cg', 'ChatGPT', 'outils'), skill('Tr', 'Trello', 'outils'),
+  skill('Hk', 'Husky', 'outils'), skill('Ps', 'PHPStan', 'outils'),
   skill('Sk', 'Slack', 'outils'), skill('Wp', 'WordPress', 'outils'), skill('Of', 'Office', 'outils'),
   skill('Iw', 'iWork', 'outils'), skill('Ac', 'Adobe Acrobat', 'outils'),
   skill('Fc', 'Final Cut Pro', 'outils'), skill('Dv', 'DaVinci Resolve', 'outils'),
@@ -142,6 +143,28 @@ export const PROJECTS: Project[] = [
       'Maintenance corrective assurée dans la durée',
     ],
     stack: ['Symfony', 'Angular'],
+  },
+  {
+    name: 'La Cavalerie',
+    tagline: 'Livraison de plats haut de gamme',
+    description: "Le site d'un chef qui livre des plats haut de gamme, réalisé à l'école DonkeySchool au sein d'une équipe de 21 personnes.",
+    points: [
+      'Maquette conçue sur Figma, puis développement',
+      'Organisation du code et des contributions à 21 développeurs',
+      'Qualité contrôlée avant chaque commit avec Husky et PHPStan',
+    ],
+    stack: ['PHP', 'PHPStan', 'Husky', 'Figma', 'Git'],
+  },
+  {
+    name: 'Appli de rencontre',
+    tagline: 'Réflexion sur une application mobile',
+    description: "Pendant mon stage de perfectionnement en juin 2024, une réunion avec le porteur d'un projet d'application de rencontre.",
+    points: [
+      'Échange sur les différentes approches possibles',
+      "Discussion des idées et des fonctionnalités de l'application",
+      'Premier contact avec un client et son besoin réel',
+    ],
+    stack: [],
   },
   {
     name: 'La Ciné Network',

@@ -8,8 +8,8 @@ import { PROJECTS } from '../data';
     <div class="wrap">
       <h2>Ce que j'ai <em class="s">construit.</em></h2>
       <p class="intro">
-        Cinq applications pensées et codées par mes soins, et un site réalisé en équipe. Ouvre un projet
-        pour voir ce qu'il y a dedans.
+        Cinq applications pensées et codées par mes soins, des projets menés en équipe et une idée
+        d'application travaillée en stage. Ouvre un projet pour voir ce qu'il y a dedans.
       </p>
       <div class="list">
         @for (project of projects; track project.name; let i = $index) {
