@@ -13,13 +13,13 @@
     <div class="actions">
       <button class="btn main" type="button" (click)="togglePitch()">
         <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
-        {{ speaking() ? 'Arrêter' : 'Écouter ma présentation' }}
+        {{ playing() ? 'Arrêter' : 'Écouter ma présentation' }}
       </button>
-      <a class="btn" [href]="videoUrl" target="_blank" rel="noopener">Voir ma vidéo</a>
+      <audio #audio src="presentation.wav" preload="auto"></audio>
       <a class="btn" href="#projets">Voir mes projets</a>
       <a class="btn" href="#contact">Me contacter</a>
     </div>
-    <p class="caption" [class.show]="caption()" aria-live="polite">{{ caption() }}</p>
+    <p class="caption" [class.show]="playing() && caption()" aria-live="polite">{{ caption() }}</p>
   </div>
 
   <div class="badge-col">
@@ -50,7 +50,7 @@
         </span>
       </button>
     </div>
-    <p class="hint">Touche le badge pour le retourner</p>
+    <p class="hint">Touchez le badge pour le retourner</p>
   </div>
 
   <div class="facts-col">
