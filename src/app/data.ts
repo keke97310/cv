@@ -30,7 +30,7 @@ export const FACTS: Fact[] = [
   { label: 'Formé à', value: 'DonkeySchool, 2023-2024' },
   { label: 'Sur le terrain', value: 'CSG depuis 2008' },
   { label: 'Stack de cœur', value: 'Angular et Symfony' },
-  { label: 'En ce moment', value: 'Port à Porte, Ostémia' },
+  { label: 'En ce moment', value: 'Port à Porte, Praxémia (anciennement Ostémia)' },
   { label: 'Je vise', value: "Programmation et contrôle d'accès" },
 ];
 
@@ -44,7 +44,7 @@ export const BADGE_BACK: { title: string; detail: string }[] = [
 
 /** Phrases lues par la synthèse vocale et affichées en sous-titres. */
 export const PITCH: string[] = [
-  "Bonjour, moi c'est Kevin.",
+  "Bonjour, moi c'est Kevin-Marcel.",
   'Depuis 2008, je protège le Centre spatial guyanais : contrôle des accès, alarmes, incidents.',
   "En 2023, je me suis formé au développement web à l'école DonkeySchool.",
   "Depuis, je conçois mes propres applications, de l'API Symfony jusqu'à l'interface Angular.",
@@ -100,7 +100,7 @@ export const PROJECTS: Project[] = [
     stack: ['Symfony', 'API Platform', 'Angular (signals)', 'Stripe Connect', 'EasyAdmin', 'MySQL'],
   },
   {
-    name: 'Ostémia',
+    name: 'Praxémia',
     tagline: "Logiciel de cabinet d'ostéopathie",
     description: "Une application de bureau qui fonctionne sans connexion Internet, pour gérer les patients et les rendez-vous d'un cabinet.",
     points: [
