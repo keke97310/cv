@@ -83,7 +83,7 @@ h1 em { font-size: 1.06em; }
 /* Repères */
 .facts dt { font-size: 13px; color: var(--muted); }
 .facts div { display: flex; justify-content: space-between; gap: 18px; padding: 13px 0; border-bottom: 1px solid var(--line); }
-.facts dd { font-weight: 500; text-align: right; font-size: 15px; }
+.facts dd { font-weight: 500; text-align: right; font-size: 15px; white-space: pre-line; }
 .quote { margin-top: 26px; font-family: var(--serif); font-style: italic; font-size: 1.55rem; line-height: 1.25; color: var(--muted); }
 
 @media (min-width: 900px) {

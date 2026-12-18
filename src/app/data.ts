@@ -14,7 +14,6 @@ export interface Diploma { title: string; text: string; }
 export interface Fact { label: string; value: string; }
 
 export const EMAIL = 'achamanakevin.dev@gmail.com';
-export const VIDEO_URL = 'https://app.heygen.com/videos/20612295d7f94558886adf488367ddc4';
 
 export const SECTIONS = [
   { id: 'apropos', label: 'À propos' },
@@ -30,8 +29,8 @@ export const FACTS: Fact[] = [
   { label: 'Formé à', value: 'DonkeySchool, 2023-2024' },
   { label: 'Sur le terrain', value: 'CSG depuis 2008' },
   { label: 'Stack de cœur', value: 'Angular et Symfony' },
-  { label: 'En ce moment', value: 'Port à Porte, Ostémia' },
-  { label: 'Je vise', value: "Programmation et contrôle d'accès" },
+  { label: 'En ce moment', value: 'Port à Porte (marketplace Outre-mer ↔ Hexagone)\nPraxémia (gestion de cabinet médical)' },
+  { label: 'Je vise', value: "Responsable Programmation et contrôle d'accès" },
 ];
 
 export const BADGE_BACK: { title: string; detail: string }[] = [
@@ -42,16 +41,17 @@ export const BADGE_BACK: { title: string; detail: string }[] = [
   { title: 'Ancien formateur', detail: 'Sécurité incendie, RSMA Guyane' },
 ];
 
-/** Phrases lues par la synthèse vocale et affichées en sous-titres. */
-export const PITCH: string[] = [
-  "Bonjour, moi c'est Kevin.",
-  'Depuis 2008, je protège le Centre spatial guyanais : contrôle des accès, alarmes, incidents.',
-  "En 2023, je me suis formé au développement web à l'école DonkeySchool.",
-  "Depuis, je conçois mes propres applications, de l'API Symfony jusqu'à l'interface Angular.",
-  "Une marketplace entre les outre-mer et la métropole, un logiciel pour cabinet d'ostéopathie, une application de gestion locative.",
-  "Le terrain m'a appris la rigueur. Le code me permet de construire.",
-  "Mon objectif : mettre cette double compétence au service des systèmes de contrôle d'accès.",
-  "Envie d'en parler ? Écrivez-moi.",
+/** Sous-titres synchronisés avec l'audio presentation.wav (43s).
+ *  Timecodes calés sur la détection de silences. */
+export interface PitchCue { start: number; end: number; text: string; }
+export const PITCH_CUES: PitchCue[] = [
+  { start: 0, end: 2.6, text: "Bonjour, moi c'est Kevin-Marcel." },
+  { start: 3, end: 9.8, text: "Depuis 2008, je protège le Centre spatial guyanais en assurant le contrôle des accès, la gestion des alarmes et des incidents." },
+  { start: 9.8, end: 14.6, text: "En 2023, je me suis formé au développement web à l'école DonkeySchool." },
+  { start: 14.6, end: 30.1, text: "Depuis, je conçois mes propres applications : une marketplace entre les Outre-mer et la métropole, un logiciel pour cabinet d'ostéopathie et une application de gestion locative, avec des API Symfony et FastAPI, et des interfaces Angular." },
+  { start: 31.4, end: 35, text: "Le terrain m'a appris la rigueur. Le code me permet de construire." },
+  { start: 36.2, end: 40.5, text: "Je souhaite mettre cette double compétence au service des systèmes de contrôle d'accès." },
+  { start: 41.4, end: 43.4, text: "Envie d'en parler ? Écrivez-moi." },
 ];
 
 export const FAMILIES: Family[] = [
@@ -91,7 +91,7 @@ export const PROJECTS: Project[] = [
   {
     name: 'Port à Porte',
     tagline: 'Marketplace des outre-mer vers la métropole',
-    description: "Une place de marché qui amène les produits des vendeurs ultramarins du port jusqu'à la porte du client en métropole. Développée à deux.",
+    description: "Une marketplace qui amène les produits des vendeurs ultramarins du port jusqu'à la porte du client en métropole. Développée à deux.",
     points: [
       'Boutiques vendeurs, blog et messagerie intégrée',
       'Panier multi-vendeurs et paiements reversés aux vendeurs',
@@ -100,7 +100,7 @@ export const PROJECTS: Project[] = [
     stack: ['Symfony', 'API Platform', 'Angular (signals)', 'Stripe Connect', 'EasyAdmin', 'MySQL'],
   },
   {
-    name: 'Ostémia',
+    name: 'Praxémia',
     tagline: "Logiciel de cabinet d'ostéopathie",
     description: "Une application de bureau qui fonctionne sans connexion Internet, pour gérer les patients et les rendez-vous d'un cabinet.",
     points: [

@@ -1,6 +1,6 @@
 <div class="wrap grid">
   <div class="text">
-    <h1>Salut, moi c'est <em class="s">Kevin.</em></h1>
+    <h1>Salut, moi c'est <em class="s">Kevin-Marcel.</em></h1>
     <p class="lead">
       Développeur full-stack à Kourou. Je conçois des applications web et desktop de bout en bout,
       de l'API Symfony à l'interface Angular.
@@ -13,13 +13,13 @@
     <div class="actions">
       <button class="btn main" type="button" (click)="togglePitch()">
         <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
-        {{ speaking() ? 'Arrêter' : 'Écouter ma présentation' }}
+        {{ playing() ? 'Arrêter' : 'Écouter ma présentation' }}
       </button>
-      <a class="btn" [href]="videoUrl" target="_blank" rel="noopener">Voir ma vidéo</a>
+      <audio #audio src="presentation.wav" preload="auto"></audio>
       <a class="btn" href="#projets">Voir mes projets</a>
       <a class="btn" href="#contact">Me contacter</a>
     </div>
-    <p class="caption" [class.show]="caption()" aria-live="polite">{{ caption() }}</p>
+    <p class="caption" [class.show]="playing() && caption()" aria-live="polite">{{ caption() }}</p>
   </div>
 
   <div class="badge-col">
@@ -33,8 +33,8 @@
               <span class="b-logo">KA</span>
               <span><b>BADGE DÉVELOPPEUR</b><small>Portfolio 2026</small></span>
             </span>
-            <img class="b-photo" src="portrait.jpg" width="300" height="400" alt="Portrait de Kevin Achamana" />
-            <span class="b-name">KEVIN ACHAMANA</span>
+            <img class="b-photo" src="portrait.jpg" width="300" height="400" alt="Portrait de Kevin-Marcel Achamana" />
+            <span class="b-name">KEVIN-MARCEL ACHAMANA</span>
             <span class="b-row"><span>KA-0001</span><span>Full-stack</span><span>Kourou</span></span>
             <span class="b-code"></span>
           </span>
@@ -45,12 +45,12 @@
                 <span>{{ line.title }}<small>{{ line.detail }}</small></span>
               </span>
             }
-            <span class="sign">Kevin</span>
+            <span class="sign">Kevin-Marcel</span>
           </span>
         </span>
       </button>
     </div>
-    <p class="hint">Touche le badge pour le retourner</p>
+    <p class="hint">Touchez le badge pour le retourner</p>
   </div>
 
   <div class="facts-col">
